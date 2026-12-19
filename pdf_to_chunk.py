@@ -102,8 +102,4 @@ def main():
 if __name__ == "__main__":
     main()
 
-    # ---- Next step: create embeddings (example) ----
-    # from sentence_transformers import SentenceTransformer
-    # model = SentenceTransformer("all-MiniLM-L6-v2")
-    # chunks = pdf_to_chunks("input.pdf")
-    # vectors = model.encode([c["text"] for c in chunks])
+  
